@@ -1,0 +1,42 @@
+<!-- public/index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Agents of Chaos — Login</title>
+  <link rel="stylesheet" href="/public/css/style.css">
+</head>
+<body>
+  <main class="container" role="main" aria-label="Agents of Chaos Login">
+    <!-- Header -->
+    <header class="header">
+      <div class="shield" id="shield" aria-hidden="true"></div>
+      <h1 class="title">AGENTS OF CHAOS</h1>
+      <p class="subtitle">CLASSIFIED ACCESS PORTAL</p>
+    </header>
+
+    <!-- Login Form -->
+    <section class="form">
+      <label for="code">SECURITY CLEARANCE CODE</label>
+      <input 
+        id="code" 
+        type="password" 
+        placeholder="Enter access code..." 
+        autocomplete="off" 
+        aria-label="Clearance code input"
+      />
+      <button id="auth">AUTHENTICATE</button>
+      <div id="status" role="status" aria-live="polite"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2025 Agents of Chaos Division • Internal Use Only</p>
+    </footer>
+  </main>
+
+  <!-- Scripts -->
+  <script src="/public/js/auth.js"></script>
+</body>
+</html>
